@@ -13,6 +13,7 @@ import Predaj from './pages/Predaj';
 import ProductDetail from './pages/ProductDetail';
 import ObchodnePodmienky from './pages/ObchodnePodmienky';
 import PodmienkyPouzivania from './pages/PodmienkyPouzivania';
+import PodmienkyZmluvy from './pages/PodmienkyZmluvy';
 import NotFound from './pages/NotFound';
 import FloatingCart from './components/FloatingCart';
 import CookieBanner from './components/CookieBanner';
@@ -89,6 +90,7 @@ function App() {
           <Route path="/predaj/:id" element={<ProductDetail />} />
           <Route path="/obchodne-podmienky" element={<ObchodnePodmienky />} />
           <Route path="/podmienky-pouzivania" element={<PodmienkyPouzivania />} />
+          <Route path="/podmienky-zmluvy/2026-12-08" element={<PodmienkyZmluvy />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </div>

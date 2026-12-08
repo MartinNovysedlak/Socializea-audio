@@ -53,6 +53,14 @@
       "changefreq": "yearly"
     },
     {
+      "path": "/podmienky-zmluvy/2026-12-08",
+      "title": "Informácie k prenájmu techniky a služieb | Socializea Audio",
+      "description": "Podrobné informácie Socializea Audio o rezervácii, prevzatí, používaní a vrátení zvukovej a svetelnej techniky. Prehľad je dostupný aj ako PDF.",
+      "keywords": "informácie k prenájmu techniky, zmluva o prenájme techniky, Socializea Audio",
+      "priority": 0.3,
+      "changefreq": "yearly"
+    },
+    {
       "path": "/podmienky-pouzivania",
       "title": "Zásady ochrany súkromia | Socializea Audio",
       "description": "Zásady ochrany súkromia Socializea Audio – GDPR, cookies, spracúvanie osobných údajov a práva návštevníkov webu socializea-audio.com.",

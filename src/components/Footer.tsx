@@ -68,6 +68,10 @@ const Footer = () => {
                 <Shield size={12} />
                 <span>Ochrana súkromia</span>
               </Link>
+              <Link to="/podmienky-zmluvy/2026-12-08" className="hover:text-[#BD20D3] transition-colors flex items-center gap-1.5">
+                <FileText size={12} aria-hidden="true" />
+                <span>Informácie k prenájmu</span>
+              </Link>
               <button
                 type="button"
                 onClick={openCookieSettings}

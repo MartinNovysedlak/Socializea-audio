@@ -5,6 +5,8 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import SeoHead from '@/components/SeoHead';
 import { Shield } from 'lucide-react';
+import { openCookieSettings } from '@/lib/cookieConsent';
+import { COMPANY } from '@/lib/company';
 
 const PodmienkyPouzivania = () => {
   return (
@@ -29,203 +31,137 @@ const PodmienkyPouzivania = () => {
             </div>
 
             <p className="text-gray-400 text-sm border-b border-white/5 pb-4">
-              <strong className="text-white">Dátum účinnosti:</strong> 1. 1. 2025 | 
-              <strong className="text-white ml-3">Verzia:</strong> 2.3
+              <strong className="text-white">Posledná aktualizácia</strong> 8. 12. 2026
             </p>
 
             <div className="text-gray-300 space-y-6 text-sm md:text-base leading-relaxed">
-
               <h2 className="text-xl font-bold text-white">1. Úvodné ustanovenia</h2>
               <p>
-                1.1. Tieto Podmienky používania a ochrany súkromia (ďalej len „Podmienky používania") upravujú pravidlá, za ktorých môžete používať webovú stránku <strong className="text-white">socializea-audio.com</strong> (ďalej len „Webová stránka") a všetky jej podstránky, služby a funkcionality.
+                Tieto zásady opisujú používanie webu <strong className="text-white">socializea-audio.com</strong>, spracúvanie osobných údajov a možnosti nastavenia súkromia.
               </p>
               <p>
-                1.2. Prevádzkovateľom Webovej stránky je <strong className="text-white">Socializea-audio (Martin Novysedlák)</strong>, miesto podnikania Čadečka 1924, 022 01 Čadca, živnosť zapísaná v živnostenskom registri Okresného úradu Čadca (ďalej len „Prevádzkovateľ").
-              </p>
-              <p>
-                1.3. Používaním Webovej stránky vyjadrujete súhlas s týmito Podmienkami používania. Ak s nimi nesúhlasíte, Webovú stránku nepoužívajte a neposkytujte prostredníctvom nej žiadne osobné údaje.
-              </p>
-              <p>
-                1.4. Prevádzkovateľ si vyhradzuje právo kedykoľvek jednostranne zmeniť tieto Podmienky používania. O zmene budete informovaní zverejnením aktualizovanej verzie na tejto stránke s uvedením dátumu účinnosti. Odporúčame vám pravidelne kontrolovať aktuálne znenie.
+                Prevádzkovateľom webu a osobných údajov je <strong className="text-white">{COMPANY.owner}, {COMPANY.brand}</strong>,{' '}
+                {COMPANY.fullAddress}. Kontaktovať nás môžete na{' '}
+                <a className="underline underline-offset-2" href={COMPANY.emailHref}>{COMPANY.email}</a>{' '}
+                alebo na čísle <a className="underline underline-offset-2" href={COMPANY.phoneHref}>{COMPANY.phone}</a>.
               </p>
 
               <h2 className="text-xl font-bold text-white">2. Rozsah a dostupnosť služieb</h2>
               <p>
-                2.1. Webová stránka slúži na:
-                <br />a) Informovanie o ponuke prenájmu a predaja zvukovej, svetelnej a súvisiacej techniky.
-                <br />b) Vytváranie rezervácií a odosielanie dopytov na prenájom techniky.
-                <br />c) Vytváranie objednávok na kúpu techniky.
-                <br />d) Poskytovanie odborných informácií, rád a blogových článkov.
-                <br />e) Komunikáciu so zákazníkmi prostredníctvom kontaktných formulárov.
-              </p>
-              <p>
-                2.2. Prevádzkovateľ sa snaží zabezpečiť nepretržitú dostupnosť Webovej stránky, avšak nezodpovedá za dočasné výpadky spôsobené technickou údržbou, poruchou serverov, výpadkom internetového pripojenia alebo inými okolnosťami, ktoré nemôže ovplyvniť.
+                Web predstavuje techniku na prenájom a predaj, DJ služby, kontakty a články. Cez katalóg, košík a formuláre nám môžete poslať dopyt. Informácie o cenách a dostupnosti spresníme v konkrétnej ponuke. Pri údržbe alebo technickom výpadku môžete využiť e-mail alebo telefón.
               </p>
 
               <h2 className="text-xl font-bold text-white">3. Autorské práva a duševné vlastníctvo</h2>
               <p>
-                3.1. Celý obsah Webovej stránky vrátane, ale nie výlučne, textov, fotografií, grafických prvkov, log, videí, zvukových nahrávok, diagramov, ilustrácií, databáz, softvérového kódu a dizajnu, je chránený autorským zákonom (zákon č. 185/2015 Z.z. Autorský zákon v platnom znení) a právom duševného vlastníctva.
-              </p>
-              <p>
-                3.2. Žiadna časť Webovej stránky nesmie byť bez predchádzajúceho písomného súhlasu Prevádzkovateľa:
-                <br />a) Kopírovaná, reprodukovaná, distribuovaná, zverejňovaná, prenášaná, upravovaná alebo inak používaná na komerčné účely.
-                <br />b) Použitá na vytváranie odvodených diel.
-                <br />c) Vkladaná do iných webových stránok (framing, hotlinking) bez súhlasu.
-              </p>
-              <p>
-                3.3. Fotografie produktov, ktoré nie sú výhradným vlastníctvom Prevádzkovateľa, sú použité na základe licencie (napr. Unsplash) alebo so súhlasom vlastníka.
-              </p>
-              <p>
-                3.4. Ochranné známky, logá a názvy značiek uvedené na Webovej stránke sú majetkom ich príslušných vlastníkov a sú použité výhradne na identifikačné účely.
+                Texty, fotografie, grafika a ďalší obsah sú chránené v rozsahu Autorského zákona č. 185/2015 Z. z. Obsah možno použiť podľa uplatniteľnej licencie, so súhlasom nositeľa práv alebo v rozsahu zákonnej výnimky. Značky výrobcov označujú ponúkané výrobky.
               </p>
 
               <h2 className="text-xl font-bold text-white">4. Používanie webovej stránky</h2>
               <p>
-                4.1. Používateľ sa zaväzuje používať Webovú stránku v súlade s platnými právnymi predpismi, týmito Podmienkami používania a dobrými mravmi.
-              </p>
-              <p>
-                4.2. Používateľovi je zakázané:
-                <br />a) Zasahovať do bezpečnosti Webovej stránky (napr. pokusy o neoprávnený prístup, hackerské útoky, šírenie škodlivého kódu).
-                <br />b) Používať Webovú stránku na šírenie spam-u, nevyžiadanej reklamy alebo iného nevyžiadaného obsahu.
-                <br />c) Používať automatizované nástroje (scraping, boty, crawlers) na extrakciu údajov bez predchádzajúceho súhlasu.
-                <br />d) Zverejňovať prostredníctvom Webovej stránky nezákonný, urážlivý, hanlivý, diskriminačný alebo inak nevhodný obsah.
-                <br />e) Vydávať sa za inú osobu alebo falšovať identitu.
-              </p>
-              <p>
-                4.3. Používateľ je zodpovedný za správnosť a pravdivosť údajov, ktoré prostredníctvom Webovej stránky poskytne.
+                Do formulárov uvádzajte pravdivé údaje potrebné na vybavenie otázky alebo zákazky. Pri komunikácii rešpektujte práva iných osôb a vyhnite sa nevyžiadaným správam či zásahom do fungovania webu.
               </p>
 
-              <h2 className="text-xl font-bold text-white">5. Registrácia a používateľské účty</h2>
+              <h2 className="text-xl font-bold text-white">5. Prihlásenie do administrácie</h2>
               <p>
-                5.1. Niektoré funkcionality Webovej stránky (napr. administrácia) môžu vyžadovať registráciu alebo prihlásenie. Prístupové údaje sú dôverné a používateľ ich nesmie sprístupniť tretím osobám.
-              </p>
-              <p>
-                5.2. Prevádzkovateľ nezodpovedá za škody vzniknuté v dôsledku zneužitia prístupových údajov používateľa.
+                Katalóg, košík aj formuláre sú dostupné bez zákazníckeho účtu. Prihlásenie slúži administrátorom webu. Prehliadač administrátora uchováva informáciu o prihlásení v úložisku relácie.
               </p>
 
-              <h2 className="text-xl font-bold text-white">6. Ochrana osobných údajov (GDPR)</h2>
+              <h2 className="text-xl font-bold text-white">6. Ochrana osobných údajov</h2>
+              <h3 className="text-lg font-bold text-white mt-6">6.1. Účely a právne základy</h3>
               <p>
-                6.1. Prevádzkovateľ spracúva osobné údaje v súlade s nariadením Európskeho parlamentu a Rady (EÚ) 2016/679 (GDPR), zákonom č. 18/2018 Z.z. o ochrane osobných údajov a súvisiacimi právnymi predpismi.
+                <strong className="text-white">Dopyt, rezervácia a zákazka.</strong> Pri odoslaní formulára spracúvame podľa jeho typu meno, e-mail, telefón, obsah správy, vybranú techniku a služby, termín a údaje o mieste alebo doprave. Pri uzatvorení a plnení zmluvy používame aj potrebné identifikačné, platobné a zmluvné údaje. V podpísanej zmluve môže byť aj dátum narodenia, ak je potrebný na spoľahlivú identifikáciu osoby. Rodné číslo spracúvame len vtedy, ak je na identifikáciu nevyhnutné podľa{' '}
+                <a className="underline underline-offset-2" href="https://static.slov-lex.sk/static/SK/ZZ/2018/18/20260818.html#paragraf-78">§ 78 ods. 4 zákona č. 18/2018 Z. z.</a>
+                Právnym základom sú kroky pred uzavretím zmluvy na vašu žiadosť alebo jej plnenie podľa čl. 6 ods. 1 písm. b) GDPR. Povinné údaje sú určené formulárom. Bez kontaktných údajov alebo údajov potrebných na požadované plnenie nemusíme vedieť odpovedať alebo zákazku vybaviť.
+              </p>
+              <p>
+                <strong className="text-white">Komunikácia, bezpečnosť a nároky.</strong> Pri všeobecných otázkach, komunikácii s kontaktnými osobami objednávateľa, ochrane webu a pri uplatňovaní nárokov spracúvame potrebné kontaktné, prevádzkové a zmluvné údaje podľa čl. 6 ods. 1 písm. f) GDPR. Naším oprávneným záujmom je odpovedať na správy, zorganizovať zákazku, zabezpečiť web a preukázať alebo obhájiť nároky. Kontaktné údaje osoby poverenej zákazkou môžeme dostať od objednávateľa. Technické systémy pri pripojení môžu spracúvať IP adresu a údaje o požiadavke a prehliadači.
+              </p>
+              <p>
+                <strong className="text-white">Zákonné povinnosti.</strong> Údaje z dokladov spracúvame v rozsahu, ktorý vyžadujú uplatniteľné účtovné a daňové predpisy, podľa čl. 6 ods. 1 písm. c) GDPR.
+              </p>
+              <p>
+                <strong className="text-white">Analytika návštevnosti.</strong> Ak ju povolíte, spracúvame náhodný identifikátor relácie, navštívené stránky vrátane časti adresy za otáznikom, zdroj návštevy, čas na stránke, mieru posúvania, rozmery okna a údaje o kliknutiach vrátane označenia alebo krátkeho textu prvku. Údaje používame na vyhodnotenie fungovania webu a zlepšenie jeho používania. Právnym základom je súhlas podľa čl. 6 ods. 1 písm. a) GDPR. Ide o pseudonymný identifikátor relácie, ktorý umožňuje udalosti spájať.
+              </p>
+              <p>
+                O potvrdení dopytu a zákazky rozhoduje človek. Kalkulačka dopravy poskytuje odhad ceny podľa zadaného miesta.
               </p>
 
-              <h3 className="text-lg font-bold text-white mt-6">6.2. Správca osobných údajov</h3>
+              <h3 className="text-lg font-bold text-white mt-6">6.2. Príjemcovia a externé služby</h3>
               <p>
-                Správcom osobných údajov je Socializea-audio (Martin Novysedlák), Čadečka 1924, 022 01 Čadca, e-mail: socializea@socializea.com. Prevádzkovateľ nemenoval zodpovednú osobu (DPO), keďže na to nie je zo zákona povinný.
+                Údaje sprístupňujeme v potrebnom rozsahu osobám vybavujúcim zákazku a dodávateľom, ktorí zabezpečujú prevádzku webu a e-mailu. Web prevádzkujeme na službe Vercel. EmailJS sprostredkúva odoslanie údajov z formulárov do našej e-mailovej schránky. Supabase používame pre katalóg a databázu analytických udalostí. Pri úhrade prevodom údaje spracúvajú banky. Podľa okolností môžu byť príjemcami aj dodávatelia dohodnutého plnenia, účtovné, daňové alebo právne služby či orgány s právom na prístup k údajom.
+              </p>
+              <p>
+                Mapové podklady sa načítavajú od CARTO a mapová knižnica na kontaktnej stránke z unpkg. Pri vyhľadávaní miesta doručenia alebo výbere miesta na mape sa zadaný výraz alebo vybrané súradnice môžu poslať službe OpenStreetMap Nominatim. Niektoré obrázky sa načítavajú zo serverov Unsplash. Tieto služby pri pripojení dostávajú technické údaje, napríklad IP adresu. Pri vyžiadaní mapy alebo výpočtu dopravy používame potrebné údaje na zobrazenie mapy alebo vypracovanie požadovaného odhadu.
               </p>
 
-              <h3 className="text-lg font-bold text-white mt-6">6.3. Aké osobné údaje spracúvame a na aký účel</h3>
+              <h3 className="text-lg font-bold text-white mt-6">6.3. Prenosy mimo Európskeho hospodárskeho priestoru</h3>
               <p>
-                <strong className="text-white">a) Kontaktné a rezervačné formuláre:</strong>
-                <br />Účel: Vybavenie dopytu, rezervácie alebo objednávky.
-                <br />Spracúvané údaje: Meno, priezvisko, e-mail, telefónne číslo, správa, dátum podujatia.
-                <br />Právny základ: Plnenie zmluvy (čl. 6 ods. 1 písm. b) GDPR) a opatrenia pred uzavretím zmluvy.
-                <br />Doba uchovávania: Po dobu trvania zmluvného vzťahu a následne 5 rokov od jeho skončenia (archivačné účely podľa zákona o účtovníctve).
-              </p>
-              <p>
-                <strong className="text-white">b) Newsletter a marketingové aktivity:</strong>
-                <br />Účel: Zasielanie informácií o novinkách, akciách a podujatiach (iba na základe výslovného súhlasu).
-                <br />Spracúvané údaje: E-mail, meno (ak je poskytnuté).
-                <br />Právny základ: Súhlas (čl. 6 ods. 1 písm. a) GDPR).
-                <br />Doba uchovávania: Do odvolania súhlasu.
-              </p>
-              <p>
-                <strong className="text-white">c) Súbory cookies (pozri samostatnú sekciu nižšie).</strong>
+                Pri medzinárodných poskytovateľoch závisí možnosť prenosu mimo EHP od použitej služby a jej nastavenia. Pri prenose, za ktorý zodpovedáme, sa postupuje podľa kapitoly V GDPR. O informáciu o konkrétnom prenose, uplatnenom mechanizme a o kópiu použitých záruk alebo o miesto, kde sú dostupné, môžete požiadať na kontaktnom e-maile.
               </p>
 
-              <h3 className="text-lg font-bold text-white mt-6">6.4. Príjemcovia osobných údajov</h3>
+              <h3 className="text-lg font-bold text-white mt-6">6.4. Uchovávanie údajov</h3>
               <p>
-                Vaše osobné údaje sú sprístupnené výhradne:
-                <br />a) Prevádzkovateľovi v nevyhnutnom rozsahu.
-                <br />b) Poskytovateľovi e-mailovej služby (EmailJS) pre účely odosielania správ – EmailJS spracúva údaje na základe spracovateľskej zmluvy v súlade s GDPR.
-                <br />c) Poskytovateľovi webhostingu a cloudových služieb.
-                <br />d) Príslušným orgánom štátnej správy (napr. daňový úrad, súd) v rozsahu a prípadoch stanovených zákonom.
-              </p>
-              <p>
-                Vaše osobné údaje nie sú poskytované tretím stranám na ich marketingové účely.
+                Správy a dopyty uchovávame podľa trvania komunikácie a potreby vybavenia alebo nadviazania na dopyt. Zmluvné podklady uchovávame počas zákazky a ďalej podľa lehôt na uplatnenie alebo obhajobu nárokov. Pri účtovných a daňových dokladoch rozhodujú zákonné lehoty. Pri technických záznamoch vychádzame z času potrebného na prevádzku, bezpečnosť a riešenie incidentov. Čistenie jednotlivých analytických udalostí je nastavené na záznamy staršie ako 90 dní. Denné súhrny podľa stránok slúžia na dlhodobejšie porovnávanie návštevnosti.
               </p>
 
-              <h3 className="text-lg font-bold text-white mt-6">6.5. Prenos údajov do tretích krajín</h3>
+              <h3 className="text-lg font-bold text-white mt-6">6.5. Vaše práva</h3>
               <p>
-                Vaše osobné údaje sú spracúvané výhradne na území Európskej únie a Európskeho hospodárskeho priestoru (EÚ/EHP). V prípade použitia služieb, ktoré môžu zahŕňať spracovanie mimo EÚ/EHP (napr. EmailJS), je zabezpečená primeraná úroveň ochrany prostredníctvom štandardných zmluvných doložiek (SCC).
+                Na kontaktnom e-maile alebo poštovej adrese môžete požiadať o prístup k údajom a ich kópiu, opravu, výmaz alebo obmedzenie spracúvania za podmienok GDPR. Pri automatizovanom spracúvaní založenom na súhlase alebo zmluve môžete za podmienok GDPR požiadať o prenosnosť údajov, ktoré ste nám poskytli.
+              </p>
+              <p>
+                <strong className="text-white">Právo namietať.</strong> Proti spracúvaniu založenému na oprávnenom záujme môžete namietať z dôvodov, ktoré sa týkajú vašej situácie. Súhlas môžete kedykoľvek odvolať bez vplyvu na zákonnosť spracúvania do odvolania.
+              </p>
+              <p>
+                Máte právo podať sťažnosť príslušnému dozornému orgánu. Na Slovensku môžete podať návrh na začatie konania{' '}
+                <a className="underline underline-offset-2" href="https://dataprotection.gov.sk/sk/urad/konanie-ochrane-osobnych-udajov/">
+                  Úradu na ochranu osobných údajov Slovenskej republiky
+                </a>.
               </p>
 
-              <h3 className="text-lg font-bold text-white mt-6">6.6. Vaše práva podľa GDPR</h3>
+              <h2 className="text-xl font-bold text-white">7. Cookies a úložisko prehliadača</h2>
               <p>
-                V súvislosti so spracúvaním vašich osobných údajov máte nasledujúce práva:
-                <br />a) <strong className="text-white">Právo na prístup</strong> – máte právo získať potvrdenie, či spracúvame vaše údaje, a ak áno, máte právo získať kópiu týchto údajov.
-                <br />b) <strong className="text-white">Právo na opravu</strong> – ak sú vaše údaje nepresné alebo neúplné, máte právo na ich opravu.
-                <br />c) <strong className="text-white">Právo na výmaz („právo byť zabudnutý")</strong> – máte právo požiadať o vymazanie vašich údajov, ak už nie sú potrebné na účel, na ktorý boli zhromaždené, alebo ak odvoláte súhlas.
-                <br />d) <strong className="text-white">Právo na obmedzenie spracúvania</strong> – máte právo požiadať o obmedzenie spracúvania v určitých prípadoch (napr. ak namietate presnosť údajov).
-                <br />e) <strong className="text-white">Právo namietať</strong> – máte právo namietať spracúvanie vašich údajov založené na oprávnenom záujme.
-                <br />f) <strong className="text-white">Právo na prenosnosť údajov</strong> – máte právo získať svoje údaje v štruktúrovanom, bežne používanom a strojovo čitateľnom formáte a preniesť ich inému správcovi.
-                <br />g) <strong className="text-white">Právo podať sťažnosť</strong> – ak sa domnievate, že spracúvanie vašich údajov je v rozpore s GDPR, máte právo podať sťažnosť dozornému orgánu – Úradu na ochranu osobných údajov Slovenskej republiky (www.dataprotection.gov.sk).
+                Pravidlá pre ukladanie údajov na zariadení podľa § 109 ods. 8 zákona č. 452/2021 Z. z. sa vzťahujú aj na podobné úložiská prehliadača. Voliteľná analytika je pri prvom otvorení vypnutá a zapína sa po vašom súhlase.
+              </p>
+              <p>
+                <strong className="text-white">Fungovanie webu.</strong> Úložisko prehliadača si pamätá položky a balíky v košíku a voľbu v nastaveniach cookies vrátane času jej uloženia. Úložisko relácie pomáha pri návrate na predchádzajúce miesto v katalógu a slúži pri prihlásení administrátora. Uložený košík a voľbu možno odstrániť vymazaním údajov tohto webu v prehliadači.
+              </p>
+              <p>
+                <strong className="text-white">Analytika a marketing.</strong> Po povolení analytiky sa v prehliadači ukladá náhodný identifikátor a čas poslednej analytickej udalosti. Po viac než 30 minútach nečinnosti dostane ďalšia analytická návšteva nový identifikátor. Nastavenia môžu zobraziť aj marketingovú voľbu. Táto voľba aktuálne nespúšťa reklamné meranie na webe.
+              </p>
+              <p>
+                Výber môžete zmeniť v{' '}
+                <button type="button" className="underline underline-offset-2 hover:text-white" onClick={openCookieSettings}>nastaveniach cookies</button>{' '}
+                alebo cez odkaz v pätičke. Voľbou „Len nevyhnutné“ vypnete zber nových analytických udalostí na tomto zariadení. Vymazaním údajov webu obnovíte zobrazenie ponuky nastavení a vymažete aj uložený košík.
               </p>
 
-              <h2 className="text-xl font-bold text-white">7. Cookies a podobné technológie</h2>
+              <h2 className="text-xl font-bold text-white">8. Zodpovednosť</h2>
               <p>
-                7.1. Webová stránka používa súbory cookies a podobné technológie (ďalej len „Cookies"), ako aj úložisko prehliadača (localStorage) na zabezpečenie správneho fungovania. Súhlas s voliteľnými cookies zbierame prostredníctvom cookie bannera.
-              </p>
-              <p>
-                7.2. <strong className="text-white">Aké cookies a úložisko používame:</strong>
-              </p>
-              <p>
-                <strong className="text-white">a) Nevyhnutné:</strong> Košík rezervácie, technické nastavenia relácie a uloženie vášho súhlasu s cookies. Bez nich by stránka nefungovala správne. Nie je možné ich odmietnuť.
-              </p>
-              <p>
-                <strong className="text-white">b) Analytické:</strong> Zapnú sa len po vašom súhlase v cookie banneri. Slúžia na anonymné štatistiky návštevnosti. Ak súhlas neudelíte, tieto cookies nespúšťame.
-              </p>
-              <p>
-                <strong className="text-white">c) Marketingové:</strong> Zapnú sa len po vašom súhlase. V súčasnosti reklamné meranie nespúšťame, aj keď súhlas udelíte, kým ho v systéme výslovne nezapneme.
-              </p>
-              <p>
-                7.3. Súhlas môžete kedykoľvek zmeniť cez odkaz „Nastavenie cookies“ v pätičke stránky. Cookies môžete spravovať aj v nastaveniach prehliadača (Chrome, Firefox, Safari, Edge).
-              </p>
-
-              <h2 className="text-xl font-bold text-white">8. Obmedzenie zodpovednosti</h2>
-              <p>
-                8.1. Webová stránka je poskytovaná „tak, ako je" (as is). Prevádzkovateľ nezodpovedá za:
-                <br />a) Prípadné chyby, nepresnosti alebo opomenutia v obsahu.
-                <br />b) Dočasnú nedostupnosť stránky z technických príčin.
-                <br />c) Škody spôsobené vírusmi, malvérom alebo iným škodlivým kódom.
-                <br />d) Obsah externých webových stránok, na ktoré Webová stránka odkazuje.
-                <br />e) Škody vzniknuté v dôsledku použitia informácií zverejnených na Webovej stránke.
+                Informácie v katalógu a kalkulačke slúžia na orientáciu pri výbere. Dohodnutý rozsah, termín a cenu určuje konkrétna zákazka. Zodpovednosť za prevádzku webu a dohodnuté plnenia sa posudzuje podľa zákona a zmluvy so zachovaním záväzných práv spotrebiteľa.
               </p>
 
               <h2 className="text-xl font-bold text-white">9. Odkazy na tretie strany</h2>
               <p>
-                9.1. Webová stránka môže obsahovať odkazy na externé webové stránky (napr. sociálne siete, mapové podklady). Prevádzkovateľ nemá kontrolu nad obsahom a postupmi týchto stránok a nezodpovedá za ne.
+                Pri otvorení odkazu na sociálnu sieť, mapu alebo inú externú službu sa uplatnia pravidlá poskytovateľa danej služby. Údaje odosielané pri zobrazovaní mapových a obrazových podkladov na tomto webe opisuje časť 6.2.
               </p>
 
               <h2 className="text-xl font-bold text-white">10. Zmluva uzatváraná na diaľku</h2>
               <p>
-                10.1. Webová stránka umožňuje uzatváranie zmlúv na diaľku (rezervácia prenájmu, objednávka predaja). Vzťahuje sa na ne zákon č. 102/2014 Z.z. o ochrane spotrebiteľa pri predaji tovaru na diaľku.
-              </p>
-              <p>
-                10.2. Pri predaji tovaru platia výnimky stanovené v § 7 ods. 6 zákona č. 102/2014 Z.z.
+                Pri spotrebiteľskej zmluve uzavretej na diaľku sa uplatňuje zákon č. 108/2024 Z. z. Pred uzavretím takejto zmluvy poskytujeme zákonné informácie vrátane poučenia o odstúpení a vzorového formulára, ak sa vyžadujú. Rozhodujú údaje o konkrétnom plnení a spôsob uzavretia zmluvy.
               </p>
 
               <h2 className="text-xl font-bold text-white">11. Riešenie sporov</h2>
               <p>
-                11.1. Všetky spory medzi Prevádzkovateľom a používateľom sa budú riešiť prednostne mimosúdnou cestou.
-              </p>
-              <p>
-                11.2. Prípadné súdne spory bude riešiť miestne a vecne príslušný súd Slovenskej republiky.
+                Otázku, výhradu alebo žiadosť o nápravu nám môžete doručiť e-mailom alebo poštou. Pri spotrebiteľskom spore môže spotrebiteľ za zákonných podmienok využiť alternatívne riešenie sporu podľa zákona č. 391/2015 Z. z. Právo obrátiť sa na súd tým zostáva zachované.
               </p>
 
               <h2 className="text-xl font-bold text-white">12. Záverečné ustanovenia</h2>
               <p>
-                12.1. Tieto Podmienky používania nadobúdajú účinnosť dňom 1. 1. 2025.
-              </p>
-              <p>
-                12.2. Prevádzkovateľ si vyhradzuje právo jednostranne meniť tieto Podmienky používania.
-              </p>
-              <p>
-                12.3. V prípade akýchkoľvek otázok nás kontaktujte na e-mailovej adrese: socializea@socializea.com.
+                Dátum poslednej aktualizácie je uvedený v úvode. Zmeny dohodnutých zákaziek sa potvrdzujú spôsobom podľa zmluvy a zákona.
               </p>
 
               <div className="border-t border-white/5 pt-6 mt-6 text-xs text-gray-500">
-                <p>Socializea-audio (Martin Novysedlák) | Čadečka 1924, 022 01 Čadca | Živnosť zapísaná v živnostenskom registri Okresného úradu Čadca</p>
-                <p className="mt-1">E-mail: socializea@socializea.com | Tel: +421 948 070 577 | Web: socializea-audio.com</p>
+                <p>{COMPANY.owner}, {COMPANY.brand}, {COMPANY.fullAddress}</p>
+                <p className="mt-1">{COMPANY.email}, {COMPANY.phone}, socializea-audio.com</p>
               </div>
             </div>
           </div>
